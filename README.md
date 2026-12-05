@@ -2,6 +2,10 @@
 
 A comprehensive collection of Python Object-Oriented Programming (OOP) examples demonstrating both fundamental and advanced concepts.
 
+🚀 **Master Python OOP with 21 hands-on examples** — from basics to advanced magic like decorators, metaclasses, and custom iterators!
+
+Curated by **Afaq Ul Islam** for beginners, pros, and interview preparers! 💡🐍
+
 ---
 
 ## 📚 Overview
